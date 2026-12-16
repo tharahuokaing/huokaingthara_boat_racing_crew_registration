@@ -1,0 +1,337 @@
+/* ==========================================================================
+   1. ROOT VARIABLES & GLOBAL RESET
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Hanuman:wght@400;700&family=Moul&family=Noto+Serif+Khmer:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-red: #a32a2a;
+    --secondary-color: #d4af37;
+    --gold-accent: #b08d47;
+    --gold-light: #7a5c2b;
+    --border-color: #f0e2d0;
+    --bg-cream: #fcf8f2;
+    --card-bg: #ffffff;
+    --text-dark: #333333;
+    --text-muted: #666666;
+    --shadow-soft: 0 6px 20px rgba(220, 180, 140, 0.25);
+
+    --font-khmer-moul: 'Moul', serif;
+    --font-khmer-body: 'Noto Serif Khmer', 'Hanuman', serif;
+    --font-en-serif: 'Playfair Display', Georgia, serif;
+    --font-en-sans: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-khmer-body);
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    line-height: 1.6;
+    padding: 20px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ==========================================================================
+   2. MAIN CONTAINER & HERO IMAGE
+   ========================================================================== */
+.invitation-container {
+    background: var(--card-bg);
+    width: 100%;
+    max-width: 640px;
+    padding: 30px 24px;
+    border-radius: 20px;
+    box-shadow: var(--shadow-soft);
+    border: 2px solid var(--secondary-color);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.khmer-sticker-header img,
+.khmer-sticker-footer img {
+    max-width: 100%;
+    height: auto;
+    max-height: 80px;
+    margin: 8px auto;
+    display: block;
+}
+
+.hero-banner {
+    width: 100%;
+    margin: 14px 0 20px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 3px solid var(--secondary-color);
+    box-shadow: 0 6px 16px rgba(163, 42, 42, 0.18);
+}
+
+.hero-banner img {
+    width: 100%;
+    max-height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ==========================================================================
+   3. HEADER & EVENT DETAILS CTA BUTTON
+   ========================================================================== */
+header h1 {
+    font-family: var(--font-khmer-moul);
+    color: var(--primary-red);
+    font-size: 1.3rem;
+    margin-bottom: 6px;
+    font-weight: normal;
+    line-height: 1.6;
+}
+
+.title-english {
+    font-family: var(--font-en-serif);
+    color: var(--gold-light);
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.couple-info {
+    border-top: 2px dashed #e6d3ba;
+    border-bottom: 2px dashed #e6d3ba;
+    padding: 18px 10px;
+    background-color: #fffdf9;
+    border-radius: 10px;
+}
+
+.invitation-paragraph {
+    font-size: 1rem;
+    color: var(--primary-red);
+    line-height: 1.8;
+}
+
+.text-divider {
+    height: 1px;
+    width: 90px;
+    background-color: var(--gold-accent);
+    margin: 12px auto;
+    opacity: 0.6;
+}
+
+.invitation-paragraph-en {
+    font-family: var(--font-en-serif);
+    font-size: 0.9rem;
+    color: #555555;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.event-details-cta {
+    margin: 22px 0 10px;
+}
+
+.btn-event-details {
+    display: inline-block;
+    width: 100%;
+    max-width: 460px;
+    background: linear-gradient(135deg, #b08d47, #d4af37);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.96rem;
+    box-shadow: 0 4px 12px rgba(176, 141, 71, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    line-height: 1.45;
+}
+
+.btn-event-details:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(176, 141, 71, 0.45);
+}
+
+.btn-en {
+    font-family: var(--font-en-sans);
+    font-size: 0.78rem;
+    font-weight: 500;
+    opacity: 0.95;
+}
+
+/* ==========================================================================
+   4. REGISTRATION FORM & STATUS BANNER
+   ========================================================================== */
+.registration-section {
+    margin-top: 22px;
+    padding: 22px 18px;
+    background: #fffcf7;
+    border: 1.5px solid var(--border-color);
+    border-radius: 14px;
+    text-align: left;
+}
+
+.section-heading {
+    font-family: var(--font-khmer-moul);
+    font-size: 1.08rem;
+    color: var(--gold-light);
+    text-align: center;
+    font-weight: normal;
+    margin-bottom: 4px;
+}
+
+.section-subheading {
+    font-family: var(--font-en-sans);
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.status-banner {
+    background-color: #edf9f0;
+    border-left: 4px solid #2e7d32;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    color: #1b5e20;
+}
+
+.status-banner.error {
+    background-color: #fdecea;
+    border-left-color: #c62828;
+    color: #b71c1c;
+}
+
+.status-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+}
+
+.status-message {
+    font-size: 0.86rem;
+    line-height: 1.5;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.label-en {
+    font-family: var(--font-en-sans);
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--gold-light);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1.5px solid #e2cfa9;
+    border-radius: 8px;
+    font-family: var(--font-khmer-body);
+    font-size: 0.92rem;
+    color: var(--text-dark);
+    background-color: #ffffff;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-red);
+    box-shadow: 0 0 0 3px rgba(163, 42, 42, 0.12);
+}
+
+.btn-submit {
+    width: 100%;
+    background: linear-gradient(135deg, #800020, #a32a2a);
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 20px;
+    font-family: var(--font-khmer-body);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 14px rgba(163, 42, 42, 0.3);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    margin-top: 6px;
+    line-height: 1.45;
+}
+
+.btn-submit:hover:not(:disabled) {
+    transform: translateY(-2px);
+}
+
+.btn-submit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* ==========================================================================
+   5. FOOTER & RESPONSIVE DESIGN
+   ========================================================================== */
+footer {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px dashed #e6d3ba;
+    text-align: center;
+}
+
+.footer-respect-km {
+    font-size: 0.92rem;
+    color: #444444;
+    margin-bottom: 6px;
+}
+
+.footer-respect-en {
+    font-family: var(--font-en-sans);
+    font-size: 0.82rem;
+    color: var(--gold-light);
+    margin-bottom: 10px;
+}
+
+.footer-copyright {
+    font-family: var(--font-en-sans);
+    font-size: 0.78rem;
+    color: #999999;
+}
+
+@media (max-width: 520px) {
+    .invitation-container {
+        padding: 20px 14px;
+    }
+
+    header h1 {
+        font-size: 1.1rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
