@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ចុះឈ្មោះចំណុះទូកង ហួកាំង ថារ៉ា - Boat Racing Crew Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="footer.png">
+</head>
+<body>
+
+    <div class="invitation-container">
+        <!-- Decorative Header Ornament -->
+        <div class="khmer-sticker-header">
+            <img src="footer.png" alt="Decorative Traditional Header Sign">
+        </div>
+
+        <!-- Top Hero Banner Image (boat_racing.jpg) -->
+        <div class="hero-banner">
+            <img src="boat_racing.jpg" alt="ពិធីប្រណាំងអ៊ុំទូក ហួកាំង ថារ៉ា - Huokaing Thara Boat Racing">
+        </div>
+
+        <!-- Bilingual Invitation Header -->
+        <header>
+            <h1>🚣 សេចក្តីជូនដំណឹង និងចុះឈ្មោះចំណុះទូកង 🚣</h1>
+            <div class="title-english">Boat Racing Crew Registration &amp; Wedding Announcement</div>
+
+            <div class="couple-info">
+                <p class="invitation-paragraph">
+                    <strong>កុំភ្លេចចូលរួមប្រណាំងអ៊ុំទូក ក្នុងពិធីមង្គលការរបស់ខ្ញុំបាទ ហួកាំង ថារ៉ា នាពេលឆាប់ៗខាងមុខនេះ រួមទាំងបញ្ជាក់ការចុះឈ្មោះជាចំណុះទូកង ហួកាំង ថារ៉ា។</strong>
+                </p>
+                <div class="text-divider"></div>
+                <p class="invitation-paragraph-en">
+                    Don't forget to join the traditional boat racing celebration at my upcoming wedding (<strong>Huokaing Thara</strong>), and confirm your official registration as a crew member of the <strong>Huokaing Thara Racing Boat</strong>.
+                </p>
+            </div>
+
+            <!-- Event Details Link Button -->
+            <div class="event-details-cta">
+                <a href="https://tharahuokaing.github.io/boat_racing/" target="_blank" rel="noopener noreferrer" class="btn-event-details">
+                    📋 ចុចទីនេះដើម្បីមើល ព្រឹត្តិការណ៍ប្រកួតលម្អិត<br>
+                    <span class="btn-en">Click here to view Detailed Race Event Schedule</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- Rower Registration Form -->
+        <main>
+            <section class="registration-section">
+                <h2 class="section-heading">✍️ ទម្រង់បញ្ជាក់ការចុះឈ្មោះចំណុះទូកង</h2>
+                <p class="section-subheading">Official Rower Crew Confirmation Form</p>
+
+                <!-- Status Banner (Shown after submission before redirect) -->
+                <div id="regStatusBanner" class="status-banner" style="display: none;">
+                    <div id="regStatusTitle" class="status-title"></div>
+                    <div id="regStatusMessage" class="status-message"></div>
+                </div>
+
+                <form id="boatRegistrationForm"
+                      data-script-url="YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL"
+                      data-redirect-url="YOUR_GOOGLE_SHEET_OR_CONFIRMATION_URL">
+
+                    <div class="form-group">
+                        <label for="fullName">
+                            ឈ្មោះពេញ (គោត្តនាម និងនាម) *<br>
+                            <span class="label-en">Full Name *</span>
+                        </label>
+                        <input type="text" id="fullName" name="fullName" required
+                               placeholder="ឧទាហរណ៍៖ ហួកាំង ថារ៉ា / e.g., Huokaing Thara">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="gender">
+                                ភេទ *<br>
+                                <span class="label-en">Gender *</span>
+                            </label>
+                            <select id="gender" name="gender" required>
+                                <option value="">-- ជ្រើសរើស / Select --</option>
+                                <option value="ប្រុស (Male)">ប្រុស / Male</option>
+                                <option value="ស្រី (Female)">ស្រី / Female</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="age">
+                                អាយុ *<br>
+                                <span class="label-en">Age *</span>
+                            </label>
+                            <input type="number" id="age" name="age" min="16" max="65" required
+                                   placeholder="ឧ. 25">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">
+                            លេខទូរស័ព្ទ / Telegram *<br>
+                            <span class="label-en">Phone Number / Telegram *</span>
+                        </label>
+                        <input type="tel" id="phone" name="phone" required
+                               placeholder="ឧទាហរណ៍៖ 087 204 155">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="boatPosition">
+                            តួនាទីក្នុងទូកង *<br>
+                            <span class="label-en">Preferred Boat Crew Role *</span>
+                        </label>
+                        <select id="boatPosition" name="boatPosition" required>
+                            <option value="ចំណុះទូកអុំ (Rower / Paddler)">ចំណុះទូកអុំ / Rower (Paddler)</option>
+                            <option value="អ្នកកាន់ចង្កូត (Helmsman / Steerer)">អ្នកកាន់ចង្កូត / Helmsman (Steerer)</option>
+                            <option value="អ្នករាំក្បាលទូក (Bow Dancer / Leader)">អ្នករាំក្បាលទូក / Bow Dancer (Leader)</option>
+                            <option value="អ្នកវាយស្គរ / គង (Drummer / Gong)">អ្នកវាយស្គរ ឬគង / Drummer or Gong</option>
+                            <option value="កីឡាករបម្រុង (Reserve Rower)">កីឡាករបម្រុង / Reserve Rower</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">
+                            បទពិសោធន៍អុំទូកង<br>
+                            <span class="label-en">Boat Racing Experience</span>
+                        </label>
+                        <select id="experience" name="experience">
+                            <option value="ធ្លាប់ប្រណាំង (Experienced Rower)">ធ្លាប់ចូលរួមប្រណាំង / Experienced Rower</option>
+                            <option value="អ្នកស្ម័គ្រចិត្តថ្មី (First-Time Volunteer)">អ្នកស្ម័គ្រចិត្តថ្មី / First-Time Volunteer</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">
+                            មតិយោបល់ ឬទំហំអាវក្រុម (S, M, L, XL, XXL)<br>
+                            <span class="label-en">Jersey Size or Additional Notes</span>
+                        </label>
+                        <textarea id="notes" name="notes" rows="3"
+                                  placeholder="បញ្ជាក់ទំហំអាវ ឬទីតាំងស្នាក់នៅ... / Enter jersey size or address..."></textarea>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="btn-submit">
+                        ✅ បញ្ជាក់ការចុះឈ្មោះចំណុះទូកង<br>
+                        <span class="btn-en">Submit Crew Registration</span>
+                    </button>
+                </form>
+            </section>
+        </main>
+
+        <!-- Bilingual Footer -->
+        <footer>
+            <p class="footer-respect-km">
+                ដោយក្តីគោរព និងរាប់អានពី<br>
+                <strong>កូនកំលោះ ហួកាំង ថារ៉ា និង កូនក្រមុំ ខេន លីដា</strong>
+            </p>
+            <p class="footer-respect-en">
+                With highest respect and warm regards from<br>
+                <strong>Groom Huokaing Thara &amp; Bride Khen Lida</strong>
+            </p>
+            <p class="footer-copyright">
+                © ២០២៦ ទូកង ហួកាំង ថារ៉ា | © 2026 Huokaing Thara Racing Boat
+            </p>
+        </footer>
+
+        <div class="khmer-sticker-footer">
+            <img src="footer.png" alt="Decorative Traditional Footer Sign">
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="music.js"></script>
+</body>
+</html>
