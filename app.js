@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Disable button while sending
         submitBtn.disabled = true;
-        submitBtn.innerHTML = `⏳ កំពុងរក្សាទុកទិន្នន័យ...<br><span class="btn-en">Saving registration to Google Sheets...</span>`;
+        submitBtn.innerHTML = `⏳ កំពុងរក្សាទុកទិន្នន័យ...<br><span class="btn-en">Saving registration...</span>`;
 
         // Collect form fields
         const payload = {
@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Show bilingual success confirmation banner
             statusBanner.classList.remove('error');
             statusBanner.style.display = 'block';
-            statusTitle.textContent = '✅ ការចុះឈ្មោះត្រូវបានរក្សាទុកក្នុង Google Sheets ដោយជោគជ័យ! / Registration Saved Successfully!';
+            statusTitle.textContent = '✅ ការចុះឈ្មោះត្រូវបានរក្សាទុកដោយជោគជ័យ! / Registration Saved Successfully!';
             statusMessage.textContent = 'សូមអរគុណសម្រាប់ការចូលរួមជាចំណុះទូកង ហួកាំង ថារ៉ា! កំពុងបញ្ជូនទៅកាន់ទំព័រទិន្នន័យ... / Thank you for registering! Redirecting to database...';
 
             form.reset();
